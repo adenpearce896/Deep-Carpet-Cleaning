@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Concierge BNB Cleaners, LLC — Deep Carpet Cleaning Irvine CA</title>
+    <style>
+        /* RESET & BASE */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            background: #ffffff;
+            color: #000000;
+            line-height: 1.5;
+        }
+
+        /* FLUID CONTAINER – full width with responsive padding */
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding-left: clamp(18px, 4vw, 70px);
+            padding-right: clamp(18px, 4vw, 70px);
+        }
+
+        /* HEADER – compact, professional, white/dark green/blue */
+        .article-header {
+            background: #ffffff;
+            border-bottom: 3px solid #1a4d6b;
+            padding: 12px 0 10px 0;
+        }
+
+        .header-inner {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px 20px;
+        }
+
+        .header-logo-area {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .logo-img {
+            width: 100px;
+            height: auto;
+            max-width: 100%;
+            display: block;
+            object-fit: contain;
+        }
+
+        .brand-name {
+            font-size: 1rem;
+            font-weight: 700;
+            letter-spacing: 0.2px;
+            color: #1a3d2e;
+            border-left: 2px solid #1a4d6b;
+            padding-left: 10px;
+            line-height: 1.2;
+        }
+
+        .header-phone {
+            font-size: 1rem;
+            font-weight: 600;
+            color: #1a3d2e;
+            background: #f0f4f8;
+            padding: 4px 14px;
+            border-radius: 40px;
+            border: 1px solid #b8cfe0;
+            white-space: nowrap;
+        }
+
+        .header-phone span {
+            color: #1a4d6b;
+            font-weight: 700;
+        }
+
+        /* TITLE SECTION */
+        .hero-title {
+            background: #ffffff;
+            padding: 28px 0 22px 0;
+            border-bottom: 2px solid #e8eef4;
+        }
+
+        .hero-title h1 {
+            font-size: clamp(1.8rem, 5vw, 3.4rem);
+            font-weight: 800;
+            color: #1a3d2e;
+            line-height: 1.15;
+            letter-spacing: -0.01em;
+            max-width: 1100px;
+            margin-bottom: 6px;
+        }
+
+        .title-accent {
+            display: block;
+            width: 70px;
+            height: 4px;
+            background: #1a4d6b;
+            margin-top: 12px;
+            border-radius: 4px;
+        }
+
+        /* ARTICLE CONTENT – full width, justified paragraphs */
+        .article-body {
+            padding: 28px 0 40px 0;
+            background: #ffffff;
+        }
+
+        .article-body p {
+            text-align: justify;
+            font-size: clamp(0.95rem, 1.05vw, 1.1rem);
+            line-height: 1.6;
+            margin-bottom: 1rem;
+            color: #000000;
+            max-width: 100%;
+        }
+
+        .article-body h2 {
+            font-size: clamp(1.4rem, 2.5vw, 2.1rem);
+            font-weight: 700;
+            color: #1a3d2e;
+            margin: 2rem 0 0.5rem 0;
+            line-height: 1.2;
+            text-align: left;
+        }
+
+        .article-body h3 {
+            font-size: clamp(1.15rem, 1.6vw, 1.4rem);
+            font-weight: 700;
+            color: #1a3d2e;
+            margin: 1.6rem 0 0.3rem 0;
+            text-align: left;
+        }
+
+        .article-body h4 {
+            font-size: clamp(1rem, 1.3vw, 1.15rem);
+            font-weight: 700;
+            color: #1a4d6b;
+            margin: 1.4rem 0 0.3rem 0;
+            text-align: left;
+        }
+
+        .article-body ul,
+        .article-body ol {
+            text-align: justify;
+            padding-left: 1.8rem;
+            margin: 0.6rem 0 1rem 0;
+            line-height: 1.6;
+        }
+
+        .article-body li {
+            margin-bottom: 0.3rem;
+            text-align: justify;
+        }
+
+        .article-body strong {
+            color: #1a3d2e;
+            font-weight: 700;
+        }
+
+        /* brand accent box – light blue/green */
+        .info-highlight {
+            background: #f0f4f8;
+            border-left: 6px solid #1a4d6b;
+            padding: 1rem 1.5rem;
+            margin: 1.6rem 0 1.4rem 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .info-highlight p {
+            margin-bottom: 0.3rem;
+        }
+
+        /* INTERLINKING BOX — dark green / blue with proper contrast */
+        .related-article-box {
+            background: #1a3d2e;
+            border-left: 8px solid #1a4d6b;
+            padding: 1.8rem 2rem;
+            margin: 2.4rem 0 2rem 0;
+            border-radius: 0 12px 12px 0;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px 30px;
+        }
+
+        .related-article-box .related-text {
+            flex: 2 1 300px;
+            color: #ffffff;
+        }
+
+        .related-article-box .related-text h3 {
+            color: #6d9ec4;
+            font-size: 1.4rem;
+            font-weight: 700;
+            margin-bottom: 0.3rem;
+            text-align: left;
+        }
+
+        .related-article-box .related-text p {
+            color: #d4e3ed;
+            font-size: 1rem;
+            line-height: 1.5;
+            margin-bottom: 0;
+            text-align: left;
+        }
+
+        .related-article-box .related-text p strong {
+            color: #ffffff;
+            font-weight: 700;
+        }
+
+        .related-article-box .related-btn {
+            flex: 0 0 auto;
+            background: #1a4d6b;
+            color: #ffffff;
+            font-weight: 700;
+            font-size: 1.1rem;
+            padding: 12px 34px;
+            border-radius: 40px;
+            text-decoration: none;
+            text-align: center;
+            border: 2px solid #1a4d6b;
+            transition: all 0.2s ease;
+            letter-spacing: 0.3px;
+            white-space: nowrap;
+            box-shadow: 0 2px 8px rgba(26, 77, 107, 0.3);
+        }
+
+        .related-article-box .related-btn:hover {
+            background: #ffffff;
+            color: #1a3d2e;
+            border-color: #1a4d6b;
+            box-shadow: 0 4px 14px rgba(26, 77, 107, 0.4);
+        }
+
+        /* MAP SECTION */
+        .map-section {
+            padding: 24px 0 16px 0;
+            background: #ffffff;
+            border-top: 2px solid #e8eef4;
+            margin-top: 0.3rem;
+        }
+
+        .map-section h2 {
+            font-size: clamp(1.3rem, 2.2vw, 2rem);
+            font-weight: 700;
+            color: #1a3d2e;
+            margin-bottom: 0.5rem;
+            letter-spacing: -0.01em;
+        }
+
+        .map-wrapper {
+            position: relative;
+            width: 100%;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            background: #eaeaea;
+            border-radius: 10px;
+            border: 2px solid #1a4d6b;
+            margin: 12px 0 8px 0;
+        }
+
+        .map-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        /* FOOTER – dark green / blue accents */
+        .article-footer {
+            background: #1a3d2e;
+            color: #ffffff;
+            padding: 28px 0 24px 0;
+            border-top: 5px solid #1a4d6b;
+        }
+
+        .footer-inner {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 16px 24px;
+        }
+
+        .footer-brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .footer-logo {
+            width: 80px;
+            height: auto;
+            max-width: 100%;
+            display: block;
+            object-fit: contain;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 6px;
+            padding: 4px;
+        }
+
+        .footer-info {
+            font-size: 0.95rem;
+            line-height: 1.5;
+            color: #d4e3ed;
+        }
+
+        .footer-info strong {
+            color: #6d9ec4;
+            font-weight: 600;
+        }
+
+        .footer-address {
+            font-style: normal;
+            color: #b8cfe0;
+        }
+
+        .footer-phone {
+            font-weight: 600;
+            color: #ffffff;
+            background: #2a5a4a;
+            padding: 4px 14px;
+            border-radius: 30px;
+            display: inline-block;
+            border: 1px solid #6d9ec4;
+            font-size: 0.95rem;
+        }
+
+        .footer-phone span {
+            color: #6d9ec4;
+        }
+
+        .footer-copy {
+            font-size: 0.8rem;
+            color: #a5c0d4;
+            margin-top: 16px;
+            text-align: center;
+            width: 100%;
+            border-top: 1px solid #2a5a4a;
+            padding-top: 16px;
+        }
+
+        @media (max-width: 700px) {
+            .header-inner {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .brand-name {
+                font-size: 0.9rem;
+                padding-left: 8px;
+                border-left: 2px solid #1a4d6b;
+            }
+            .header-phone {
+                font-size: 0.9rem;
+                padding: 3px 12px;
+                align-self: flex-start;
+            }
+            .footer-inner {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .hero-title h1 {
+                font-size: 1.7rem;
+            }
+            .article-body h2 {
+                font-size: 1.3rem;
+            }
+            .logo-img {
+                width: 70px;
+            }
+            .footer-logo {
+                width: 60px;
+            }
+            .related-article-box {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .related-article-box .related-btn {
+                white-space: normal;
+                width: 100%;
+                text-align: center;
+            }
+        }
+
+        .article-body img {
+            max-width: 100%;
+            height: auto;
+            margin: 0.6rem 0;
+            border-radius: 6px;
+            display: block;
+        }
+
+        .article-body p:last-of-type {
+            margin-bottom: 0;
+        }
+
+        a {
+            color: #1a4d6b;
+            text-decoration: underline;
+            font-weight: 600;
+            text-underline-offset: 2px;
+        }
+
+        a:hover {
+            color: #1a3d2e;
+        }
+
+        .article-body a:not([class]) {
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ===== HEADER ===== -->
+    <header class="article-header">
+        <div class="container header-inner">
+            <div class="header-logo-area">
+                <img class="logo-img" src="https://img.sanishtech.com/u/82548cfeffbe031a74e94d3a743bbd22.png" alt="Concierge BNB Cleaners, LLC">
+                <span class="brand-name">Concierge BNB Cleaners</span>
+            </div>
+            <div class="header-phone"><span>📞</span> (323) 708-7043</div>
+        </div>
+    </header>
+
+    <!-- ===== TITLE ===== -->
+    <section class="hero-title">
+        <div class="container">
+            <h1>Can Deep Carpet Cleaning Help Prepare a Rental Property for New Tenants?</h1>
+            <span class="title-accent"></span>
+        </div>
+    </section>
+
+    <!-- ===== ARTICLE BODY ===== -->
+    <main class="article-body">
+        <div class="container">
+
+            <!-- PARAGRAPH 1 (FIRST LINK → GMB) -->
+            <p>Preparing a rental property for new tenants involves more than removing old furniture and checking appliances. Clean floors, fresh carpets, and well-maintained rooms can create a better first impression. Carpets are especially important because they can hold dust, dirt, stains, and odors from previous occupants.</p>
+
+            <p>Professional <a href="https://maps.app.goo.gl/ZAZPNtGsyeDvmRzWA" target="_blank" rel="noopener noreferrer">Deep Carpet Cleaning in Irvine CA</a> can help property owners prepare rental spaces before new tenants arrive. Unlike basic vacuuming, deep carpet cleaning focuses on dirt and buildup that can settle deeper within carpet fibers.</p>
+
+            <p>Concierge BNB Cleaners, LLC provides cleaning solutions for residential and commercial properties. Understanding how deep carpet cleaning works can help rental property owners decide when this service is useful.</p>
+
+            <h2>Why Do Rental Properties Need Deep Carpet Cleaning?</h2>
+            <p>Rental properties experience regular foot traffic. Tenants may walk across carpets every day, bring in outdoor dirt, spill food or drinks, or live with pets.</p>
+            <p>Over time, these activities can affect the appearance and condition of carpeted areas.</p>
+            <p>Vacuuming can remove loose dirt from the surface, but it may not remove everything trapped deeper in the carpet.</p>
+            <p>Deep carpet cleaning can provide a more detailed cleaning before new tenants move in.</p>
+            <p>This can help create a cleaner starting point for the next occupant.</p>
+            <p>It can also give property owners an opportunity to identify carpet stains, damage, or areas that may need repair.</p>
+
+            <h2>How Is Deep Carpet Cleaning Different From Vacuuming?</h2>
+            <p>Vacuuming and deep carpet cleaning serve different purposes.</p>
+            <p>Regular vacuuming removes loose dust, dirt, hair, and debris from the carpet surface. It is an important part of routine property maintenance.</p>
+            <p><strong>Deep Carpet Cleaning</strong> focuses on dirt and buildup that may remain deeper within carpet fibers.</p>
+            <p>Professional cleaning may use specialized equipment and cleaning solutions designed for the carpet material.</p>
+            <p>The exact method depends on the carpet type, condition, and cleaning requirements.</p>
+            <p>Property owners should follow manufacturer recommendations when available.</p>
+            <p>Combining regular vacuuming with periodic deep cleaning can help maintain carpet appearance over time.</p>
+
+            <h2>Can Deep Cleaning Remove Common Carpet Stains?</h2>
+            <p>Rental carpets can develop many types of stains. Food, drinks, mud, and other substances can leave visible marks.</p>
+            <p>Some stains may respond well to professional cleaning, while others may be permanent depending on the material and how long they have been present.</p>
+            <p>Professional cleaners can assess the carpet before choosing a cleaning method.</p>
+            <p>The goal is to remove as much dirt and staining as reasonably possible without damaging the carpet.</p>
+            <p>Property owners should avoid assuming that every old stain can be completely removed.</p>
+            <p>The age of the stain, carpet material, previous cleaning attempts, and substance involved can all affect the result.</p>
+
+            <h2>Can Deep Carpet Cleaning Help With Odors?</h2>
+            <p>Carpets can absorb odors over time. Smoke, food, pets, moisture, and other sources can contribute to unpleasant smells.</p>
+            <p>Deep cleaning may help reduce odors by addressing dirt and residue within the carpet.</p>
+            <p>However, odor problems can sometimes originate beneath the carpet or from the flooring underneath.</p>
+            <p>In those situations, cleaning the carpet alone may not completely resolve the issue.</p>
+            <p>Property owners should identify the source of persistent odors before deciding on a cleaning solution.</p>
+            <p>A professional cleaning company can inspect the condition and recommend an appropriate approach.</p>
+
+            <h2>When Should Carpet Cleaning Be Scheduled?</h2>
+            <p>The best time to schedule carpet cleaning is usually after the previous tenant has moved out and before the new tenant arrives.</p>
+            <p>This creates an opportunity to clean the property while it is vacant.</p>
+            <p>A vacant rental makes it easier to access carpeted areas without moving around furniture and personal belongings.</p>
+            <p>Property owners can coordinate carpet cleaning with other turnover tasks.</p>
+            <p>For example, a <strong>House cleaning service</strong> can address kitchens, bathrooms, surfaces, and other areas while carpet cleaning focuses specifically on flooring.</p>
+            <p>Scheduling these services together can help prepare the property more efficiently.</p>
+
+            <!-- SECOND LINK (middle of article) -->
+            <h2>Can Move Out Cleaning and Carpet Cleaning Work Together?</h2>
+            <p>Yes. <strong>Move Out Cleaning</strong> and deep carpet cleaning can complement each other when preparing a rental property.</p>
+            <p>Move-out cleaning focuses on cleaning the property after the previous occupant leaves. This can include kitchens, bathrooms, cabinets, floors, doors, and other accessible surfaces.</p>
+            <p>Deep carpet cleaning provides additional attention to carpeted areas.</p>
+            <p>Using both services can create a more complete turnover cleaning process.</p>
+            <p>Property owners should discuss the property's size and condition with the cleaning provider before scheduling.</p>
+            <p>This allows the cleaning plan to address the areas that need the most attention. For reliable cleaning services, <a href="https://www.jotform.com/app/233616309530149" target="_blank" rel="noopener noreferrer">Concierge BNB Cleaners, LLC</a> offers tailored solutions.</p>
+
+            <h2>Is Carpet Cleaning Useful for Short-Term Rentals?</h2>
+            <p>Short-term rental properties may need frequent cleaning because guests can change regularly.</p>
+            <p><strong>Air BnB Cleaning</strong> typically focuses on preparing the property between guest stays.</p>
+            <p>Routine turnover cleaning can include vacuuming and basic floor care. However, periodic deep carpet cleaning may be useful when carpets experience heavy traffic.</p>
+            <p>The frequency depends on the number of bookings, property size, carpet type, and overall condition.</p>
+            <p>A busy short-term rental may need carpet cleaning more frequently than a property with occasional guests.</p>
+            <p>Property owners should monitor carpet appearance and odors instead of waiting until problems become severe.</p>
+
+            <h2>Can Deep Carpet Cleaning Help Protect a Property Investment?</h2>
+            <p>Rental properties represent significant investments. Maintaining floors, carpets, walls, appliances, and other features can help protect the property's overall condition.</p>
+            <p>Professional carpet cleaning can be part of a broader maintenance routine.</p>
+            <p>Cleaning does not prevent every type of carpet damage, but regular care can help keep carpets looking presentable.</p>
+            <p>Property owners should also address spills and stains promptly.</p>
+            <p>Waiting too long can make certain problems more difficult to handle.</p>
+            <p>A cleaning schedule can be adjusted based on tenant turnover and carpet usage.</p>
+
+            <h2>How Does Professional Cleaning Help Before New Tenants Arrive?</h2>
+            <p>Professional cleaning can reduce the amount of preparation property owners need to handle themselves.</p>
+            <p>Instead of spending hours cleaning carpets, owners or property managers can schedule professional service before the new tenant moves in.</p>
+            <p>This can be especially helpful for larger rental homes or multi-unit properties.</p>
+            <p>Professional cleaners may also identify areas that require additional attention.</p>
+            <p>Once carpet cleaning is complete, the property can receive its final inspection before the new tenant arrives.</p>
+            <p>For commercial rental spaces, <strong>Office cleaning</strong> may be needed when a business moves into a new location.</p>
+            <p>If construction or remodeling has taken place, <strong>Commercial Post Cleaning</strong> may be more appropriate than ordinary cleaning.</p>
+
+            <h2>How Do You Choose a Reliable Carpet Cleaning Service?</h2>
+            <p>Choosing a reliable provider requires more than looking at price alone.</p>
+            <p>Property owners should ask what cleaning methods are used and whether the company has experience with rental properties.</p>
+            <p>It is also important to explain the carpet type and any known stains or odors.</p>
+            <p>Ask whether furniture moving is included and whether additional services cost extra.</p>
+            <p>Scheduling is another important factor. Rental properties often have specific turnover deadlines, so the cleaning provider should be able to work within the required timeframe.</p>
+            <p>For property owners searching for <strong>Deep Carpet Cleaning in Irvine CA</strong>, Concierge BNB Cleaners, LLC provides cleaning solutions for different residential and commercial needs.</p>
+            <p>Clear communication can help ensure the service matches the property's condition.</p>
+
+            <!-- FAQ SECTION -->
+            <h2>Frequently Asked Questions</h2>
+
+            <h3>Can deep carpet cleaning help prepare a rental property for new tenants?</h3>
+            <p>Yes. Deep carpet cleaning can remove accumulated dirt, debris, and some stains before new tenants move into the property. It can be part of a larger rental turnover cleaning plan.</p>
+
+            <h3>How often should rental carpets receive deep cleaning?</h3>
+            <p>The ideal frequency depends on tenant turnover, foot traffic, carpet condition, and property usage. High-traffic rentals may require more frequent professional cleaning.</p>
+
+            <h3>Should carpet cleaning happen before or after other move-out cleaning?</h3>
+            <p>Carpet cleaning can be coordinated with move-out cleaning. In many cases, it is helpful to clean carpets after the previous tenant's belongings have been removed.</p>
+
+            <h3>Can deep carpet cleaning remove every stain?</h3>
+            <p>No. Some stains may be permanent because of their age, substance, or effect on the carpet fibers. Professional cleaning can improve many carpets but cannot guarantee complete stain removal.</p>
+
+            <h3>Can carpet cleaning be combined with a house cleaning service?</h3>
+            <p>Yes. Property owners can often schedule carpet cleaning along with a <strong>House cleaning service</strong>. This can help prepare multiple areas of the rental at the same time.</p>
+
+            <!-- CONCLUSION + THIRD LINK (website) -->
+            <h2>Conclusion</h2>
+            <p>Deep carpet cleaning can be a valuable part of preparing a rental property for new tenants. Carpets can collect dirt, stains, dust, and odors during a tenant's occupancy, and regular vacuuming may not address all of these problems.</p>
+            <p>Professional <strong>Deep Carpet Cleaning in Irvine CA</strong> can provide more detailed attention to carpeted areas before a new tenant arrives.</p>
+            <p><a href="https://www.jotform.com/app/233616309530149" target="_blank" rel="noopener noreferrer">Concierge BNB Cleaners, LLC</a> provides cleaning solutions for residential and commercial properties. Services can include <strong>House cleaning service</strong>, <strong>Air BnB Cleaning</strong>, <strong>Move Out Cleaning</strong>, <strong>Deep Carpet Cleaning</strong>, <strong>Office cleaning</strong>, and <strong>Commercial Post Cleaning</strong>.</p>
+            <p>The right cleaning schedule depends on the property's condition and how frequently it is used. By combining routine cleaning with periodic deep carpet cleaning, rental property owners can maintain cleaner spaces and provide new tenants with a better starting environment.</p>
+
+            <!-- ===== INTERLINKING BOX (before map) ===== -->
+            <div class="related-article-box">
+                <div class="related-text">
+                    <h3>📄 Related Reading</h3>
+                    <p><strong>What Is the Difference Between Move Out Cleaning and Regular Cleaning?</strong> — Learn how move-out cleaning differs from routine cleaning and how it can help prepare rental properties for new occupants.</p>
+                </div>
+                <a href="https://move-out-cleaning.vercel.app/" target="_blank" rel="noopener noreferrer" class="related-btn">Read Article →</a>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- ===== MAP SECTION ===== -->
+    <section class="map-section">
+        <div class="container">
+            <h2>📍 Find Us on Google Maps</h2>
+            <div class="map-wrapper">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3319.639803039361!2d-117.8659031!3d33.6923898!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88f4ef74dbde92a5%3A0xbb7521fabe3c3786!2sConcierge%20BNB%20Cleaners%2C%20LLC!5e0!3m2!1sen!2s!4v1787688039589!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="article-footer">
+        <div class="container">
+            <div class="footer-inner">
+                <div class="footer-brand">
+                    <img class="footer-logo" src="https://img.sanishtech.com/u/82548cfeffbe031a74e94d3a743bbd22.png" alt="Concierge BNB Cleaners, LLC">
+                    <div class="footer-info">
+                        <strong>Concierge BNB Cleaners, LLC</strong><br>
+                        <span class="footer-address">17961 Cowan, Irvine, CA 92614, United States</span>
+                    </div>
+                </div>
+                <div class="footer-phone"><span>📞</span> (323) 708-7043</div>
+            </div>
+            <div class="footer-copy">
+                &copy; 2026 Concierge BNB Cleaners, LLC — Professional Cleaning Services
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
